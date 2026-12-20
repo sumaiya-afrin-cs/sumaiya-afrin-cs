@@ -1,39 +1,34 @@
-<h2>Hi, I'm Sumaiya Afrin </h2>
+# Hi, I'm Sumaiya Afrin
 
-<p><strong>CS Student • Curious Learner • Aspiring Software Developer</strong></p>
+**Computer Science Undergraduate | Software Engineering & AI Enthusiast**
 
-<p>
-I’m deeply curious about <strong>technology</strong> and how <strong>software shapes the world</strong>. I enjoy understanding how things work behind the scenes and learning concepts <strong>from the ground up</strong> instead of rushing results.
-</p>
+Interested in the principles behind modern software, intelligent systems, and computational problem-solving. My approach emphasizes strong technical foundations, analytical thinking, and translating theoretical knowledge into practical solutions.
 
-<p>
-I believe in <strong>consistency over shortcuts</strong>. Right now, my focus is on building <strong>strong fundamentals</strong> in programming, problem-solving, and logical thinking—slowly growing into someone who can build <strong>meaningful and reliable software</strong>.
-</p>
+---
 
-<hr/>
+## Areas of Interest
 
-<h3> What I’m Currently Doing</h3>
-<ul>
-  <li> Learning programming fundamentals step by step</li>
-  <li> Improving problem-solving and logical thinking skills</li>
-  <li> Getting comfortable with Git, GitHub, and development workflows</li>
-</ul>
+- Software Engineering & Development
+- Artificial Intelligence & Machine Learning
+- Data Science & Analytics
+- Data Structures & Algorithms
+- Software Systems & Architecture
 
-<hr/>
+---
 
-<h3> Interests</h3>
-<ul>
-  <li> Software development</li>
-  <li> Technology and innovation</li>
-  <li> Learning how real systems are built</li>
-  <li> Continuous self-improvement</li>
-</ul>
+## Portfolio
 
-<hr/>
+This profile documents my academic work, technical explorations, and independent software development.
 
-<h3> Long-Term Goals</h3>
-<ul>
-  <li> Become a skilled and disciplined software developer</li>
-  <li> Build practical and impactful projects</li>
-  <li> Keep learning, improving, and growing with time</li>
-</ul>
+- **Academic Projects** — University projects and practical applications of computer science concepts.
+- **Laboratory Work** — Course-based implementations, programming exercises, and technical assignments.
+- **Independent Development** — Personal projects, experimentation, and practical problem-solving.
+
+---
+
+## Development Approach
+
+- Understanding concepts from first principles
+- Writing clean, structured, and maintainable code
+- Applying theoretical knowledge through practical implementation
+- Prioritizing consistency and continuous technical growth
